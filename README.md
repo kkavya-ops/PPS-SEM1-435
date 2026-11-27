@@ -1,2 +1,2 @@
-# Ece-C-programming project
-Collection of C programs
+# Pps Sem1 435
+Collection of C programmes
