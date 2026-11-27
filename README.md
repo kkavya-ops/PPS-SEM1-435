@@ -1,2 +1,2 @@
-# Ece-C-programming project
+# Ece-C-programming
 Collection of C programs
